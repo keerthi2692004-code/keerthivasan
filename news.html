@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Gaming News Hub</title>
+  <link rel="stylesheet" href="news.css">
+  <style>
+    body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #0f0f0f;
+  color: #fff;
+}
+
+header {
+  background-color: #1a1a1a;
+  padding: 20px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 32px;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  color: #ff7c00;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.featured, .news-grid {
+  padding: 40px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.featured h2, .news-grid h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.story {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.story img {
+  width: 100%;
+  max-width: 600px;
+  border-radius: 10px;
+}
+
+.story-text {
+  flex: 1;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background-color: #1f1f1f;
+  padding: 15px;
+  border-radius: 10px;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+footer {
+  background-color: #1a1a1a;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+  font-size: 14px;
+}
+
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🎮 Gaming News Hub</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Reviews</a>
+      <a href="#">Upcoming</a>
+      <a href="#">Esports</a>
+    </nav>
+  </header>
+
+  <section class="featured">
+    <h2>🔥 Featured Story</h2>
+    <div class="story">
+      <img src="https://via.placeholder.com/600x300" alt="Featured Game">
+      <div class="story-text">
+        <h3>CyberStrike 2077 Expansion Announced</h3>
+        <p>CD Projekt Red reveals new DLC with multiplayer mode and enhanced graphics.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="news-grid">
+    <h2>📰 Latest News</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="https://via.placeholder.com/300x150" alt="Game 1">
+        <h4>BattleZone 5 Review</h4>
+        <p>Explosive action and stunning visuals make this a must-play.</p>
+      </div>
+      <div class="card">
+        <img src="https://via.placeholder.com/300x150" alt="Game 2">
+        <h4>Indie Spotlight: PixelQuest</h4>
+        <p>A charming retro adventure with clever puzzles and pixel art.</p>
+      </div>
+      <div class="card">
+        <img src="https://via.placeholder.com/300x150" alt="Game 3">
+        <h4>Esports: Valorant Finals Recap</h4>
+        <p>Team Phoenix dominates the global stage with a flawless victory.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Gaming News Hub. All rights reserved.</p>
+  </footer>
+</body>
+</html>

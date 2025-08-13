@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Game Running</title>
+  <link rel="stylesheet" href="game.css">
+  <style>
+    body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #1a1a1a;
+  color: #fff;
+}
+
+.game-container {
+  text-align: center;
+  padding: 20px;
+}
+
+header {
+  margin-bottom: 20px;
+}
+
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  font-size: 20px;
+}
+
+.game-area {
+  position: relative;
+  width: 600px;
+  height: 400px;
+  margin: 0 auto;
+  background-color: #333;
+  border: 3px solid #ff7c00;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.runner {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background-color: #00ffcc;
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  cursor: pointer;
+  animation: bounce 1s infinite;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translate(-50%, -50%) scale(1); }
+  50% { transform: translate(-50%, -50%) scale(1.2); }
+}
+
+  </style>
+</head>
+<body>
+  <div class="game-container">
+    <header>
+      <h1>🏃 Game In Progress</h1>
+      <div class="stats">
+        <span>Score: <span id="score">0</span></span>
+        <span>Time Left: <span id="timer">60</span>s</span>
+      </div>
+    </header>
+
+    <div class="game-area">
+      <div class="runner"></div>
+    </div>
+  </div>
+
+  <script>
+    // Simple timer and score logic
+    let score = 0;
+    let timeLeft = 60;
+    const scoreEl = document.getElementById('score');
+    const timerEl = document.getElementById('timer');
+
+    const interval = setInterval(() => {
+      timeLeft--;
+      timerEl.textContent = timeLeft;
+      if (timeLeft <= 0) {
+        clearInterval(interval);
+        alert("Game Over! Final Score: " + score);
+      }
+    }, 1000);
+
+    // Simulate score increase
+    document.querySelector('.runner').addEventListener('click', () => {
+      score += 10;
+      scoreEl.textContent = score;
+    });
+  </script>
+</body>
+</html>
